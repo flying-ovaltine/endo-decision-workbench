@@ -1,6 +1,6 @@
 {
   "name": "dsh-endo-decision-team",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": false,
   "description": "内分泌临床决策专家团：给一线内分泌医生的决策工作台（鉴别清单双轴排序、反证校验、六档证据标记、急诊红线中断），规则以技能形式随包分发。Endocrinology decision workbench for frontline endocrinologists: dual-axis differential ranking, counter-evidence validation, six evidence grades, emergency red-flag interruption.",
   "type": "module",
@@ -52,7 +52,8 @@
   "author": "杨杨",
   "license": "MIT",
   "engines": {
-    "node": "^22.19.0 || >=24.0.0"
+    "node": "^22.19.0 || >=24.0.0",
+    "dsh": ">=0.2.1-rc.1 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
   },
   "devDependencies": {
     "@types/node": "^22.10.0",
